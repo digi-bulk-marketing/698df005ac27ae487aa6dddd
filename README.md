@@ -1,9 +1,14 @@
 # Java Store
 
-- Rebranding ID: 698df005ac27ae487aa6dddd
-- User ID: 698dec70ac27ae487aa6954f
-- App name: Java Store
-- Product name: Button Sender
+Java Store by Java.ltd.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/77cfa81e-e018-4cca-b85c-68186fb2a410.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/77cfa81e-e018-4cca-b85c-68186fb2a410.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/698df005ac27ae487aa6dddd/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Java Store** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/698df005ac27ae487aa6dddd/releases/latest) and reinstall.
